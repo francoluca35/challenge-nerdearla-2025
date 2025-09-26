@@ -1,0 +1,10 @@
+{
+  "name": "lab-task-manager",
+  "version": "1.0.0",
+  "description": "Aplicación web automatizada para organizar tareas de laboratorio - Solo Frontend",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "serve": "npx serve ."
+  }
+}
